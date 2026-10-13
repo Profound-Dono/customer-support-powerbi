@@ -1,4 +1,4 @@
-# Customer Support Operations & Service Quality Dashboard
+# Customer Support Operations & Service Quality Analysis
 
 ## Overview
 
