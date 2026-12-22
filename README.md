@@ -49,3 +49,6 @@ I cleaned the raw support dataset using Power Query, prepared and modelled the d
 - CSAT is missing for a substantial proportion of tickets, so customer-experience results should be interpreted with this limitation in mind.
 
 - The analysis identifies relationships and operational patterns but does not establish causal relationships.
+
+## Explore it
+https://github.com/Profound-Dono/customer-support-powerbi/blob/07e504732ee7483a6e629388c80078250ad65cac/Customer_Support_Dashboard.pbix
