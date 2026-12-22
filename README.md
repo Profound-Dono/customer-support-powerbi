@@ -3,7 +3,7 @@ This project analyzes a synthetic customer support ticket dataset using Microsof
 
 The goal was to investigate support workload, response-time performance, SLA compliance, ticket resolution, reopened tickets, and customer satisfaction.
 
-The dashboard is designed to answer practical operational questions that a support or customer-experience team could use to monitor service quality and identify areas for further investigation.
+The dashboards are designed to answer practical operational questions that a support or customer-experience team could use to monitor service quality and identify areas for further investigation.
 
 *Executive Dashboard:*
 <img width="1141" height="635" alt="01_executive_dashboard" src="https://github.com/user-attachments/assets/7ddeb877-41bb-47bc-b0a0-934bfb40a9c4" />
